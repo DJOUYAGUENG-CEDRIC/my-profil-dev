@@ -61,6 +61,20 @@ body::before {
 
 a { color: inherit; text-decoration: none; }
 
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;   /* ← ajoutez cette ligne */
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;   /* ← déjà présent, vérifiez */
+  max-width: 100%;      /* ← ajoutez cette ligne */
+}
+
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(30px); }
   to   { opacity: 1; transform: translateY(0); }
